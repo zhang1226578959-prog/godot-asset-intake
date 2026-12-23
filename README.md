@@ -1,5 +1,7 @@
 # Godot Asset Intake
 
+[![CI](https://github.com/zhang1226578959-prog/godot-asset-intake/actions/workflows/ci.yml/badge.svg)](https://github.com/zhang1226578959-prog/godot-asset-intake/actions/workflows/ci.yml)
+
 **An approval-gated pixel-art handoff CLI and Codex Skill for Godot projects.**
 
 Stop renaming art deliveries by hand, silently resizing sprite sheets, or replacing placeholders before someone has reviewed the actual output. Define an asset registry, check submitted PNGs against its contract, generate review-ready previews, and only install reviewed assets with explicit authorization.
@@ -126,7 +128,7 @@ python -m unittest discover -s scripts -p "test_*.py" -v
 
 The six tests cover review/install approval flow, stale source or modified registry checks, path escapes, integer normalization and palette snap, empty frame detection/key-color removal, and stopping a batch before any file copying if a selected entry fails preflight.
 
-See [CONTRIBUTING](CONTRIBUTING.md) and [CHANGELOG](CHANGELOG.md). The initial release candidate is version `0.1.0`. CI configuration is included; actual hosted CI has not run as part of the local packaging process.
+See [CONTRIBUTING](CONTRIBUTING.md) and [CHANGELOG](CHANGELOG.md). Current version is `0.1.0`. GitHub Actions runs the tests on every push.
 
 ## License
 

@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0
+## 0.1.0 (2026-12-24)
 
-Initial standalone release candidate.
+First public release.
 
 - CSV registry and PNG delivery intake with canvas, alpha, frame grid and palette checks.
 - Optional integer downsampling, deliberate key-color removal and palette snapping into a review-only staging directory.
