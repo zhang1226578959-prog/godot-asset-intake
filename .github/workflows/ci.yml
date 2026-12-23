@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install Pillow
+        run: python -m pip install -r requirements.txt
+      - name: Run automated tests
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Run documented example
+        run: python scripts/intake.py check --registry examples/registry.csv --inbox examples/inbox --review-dir out/ci-review
+      - name: Verify documented output
+        run: python -c "import json,pathlib; p=pathlib.Path('out/ci-review'); r=json.loads((p/'manifest.json').read_text(encoding='utf-8')); assert r['batch_errors']==[] and all(e['passed'] for e in r['entries'].values()) and (p/'sample_icon_preview.png').is_file()"

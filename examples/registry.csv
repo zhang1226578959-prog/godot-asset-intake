@@ -1,0 +1,3 @@
+id,kind,w,h,target,status,frame_w,frame_h,alpha,key_color,palette,allow_empty_frames,replaces
+sample_icon,icon,16,16,art/final/sample_icon.png,review,,,binary,,#18314B;#F4D35E;#EE964B,false,res://art/placeholder/sample.png
+sample_sheet,sheet,32,16,art/final/sample_sheet.png,review,16,16,binary,#FF00FF,#18314B;#F4D35E;#EE964B,false,

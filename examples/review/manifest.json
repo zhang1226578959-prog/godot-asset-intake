@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "entries": {
+    "sample_icon": {
+      "id": "sample_icon",
+      "source": "sample_icon.png",
+      "spec_sha256": "d47a6661ef025e987964597a95aa3a4ddbcfee467b309ecd018c55cf3367eeb8",
+      "errors": [],
+      "warnings": [],
+      "notes": [],
+      "source_sha256": "d43fe82cba8d26c747f6d49254baf8f8715bf9f13c09a698e46674d03769f654",
+      "staged": "sample_icon.png",
+      "staged_sha256": "d43fe82cba8d26c747f6d49254baf8f8715bf9f13c09a698e46674d03769f654",
+      "preview": "sample_icon_preview.png",
+      "passed": true
+    },
+    "sample_sheet": {
+      "id": "sample_sheet",
+      "source": "sample_sheet.png",
+      "spec_sha256": "b37ee683aa523557283d343e35e940839047c060366dc40ff62f65d1b6ad5300",
+      "errors": [],
+      "warnings": [],
+      "notes": [
+        "key-color pixels removed: 372"
+      ],
+      "source_sha256": "6f3439db04b5abfbc85cb70c6478a6f72352712a7882ca0ed28bfd23f47e98fd",
+      "staged": "sample_sheet.png",
+      "staged_sha256": "4de60220152ac4a51260667622b9f172d1b3fa879d8e4793d92494d82de44686",
+      "preview": "sample_sheet_preview.png",
+      "passed": true
+    }
+  },
+  "batch_errors": []
+}

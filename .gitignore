@@ -1,0 +1,27 @@
+# Python generated files and local dependencies
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Godot/editor and local work
+.godot/
+*.import
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local outputs; the synthetic examples are versioned separately.
+/out/
+/build/
+/dist/
+/_test_*/
+/_verify_*/
